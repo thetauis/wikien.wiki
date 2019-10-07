@@ -5,5 +5,5 @@
 ```tex
 \usepackage{mathrsfs}
 % etter begin{document}
-\mathscr{V}
+$$\mathscr{V}_0 = \mathscr{V} \sqrt{\frac{v^2}{c^2}}$$
 ```
