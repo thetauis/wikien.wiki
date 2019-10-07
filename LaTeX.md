@@ -7,13 +7,16 @@
 ```tex
 % preamble
 \usepackage{amsmath}
+\newcommand{\nvec}[1]{\boldsymbol{#1}}
 \newcommand{\ihat}{\boldsymbol{\hat{\textbf{\i}}}}
 \newcommand{\jhat}{\boldsymbol{\hat{\textbf{\j}}}}
 \newcommand{\hhat}{\boldsymbol{\hat{\textbf{k}}}}
 
 % test
-
-$$ \vec{v} = x \ihat + y \jhat + z \hhat$$
+   \begin{align*}
+        \nvec{v} &= x \ihat + y \jhat + z \hhat \\
+        \vec{v} &= x \ihat + y \jhat + z \hhat
+    \end{align*}
 
 ```
 
