@@ -1,4 +1,23 @@
 # Tips og triks
+
+### FYS 100 i LaTeX
+
+[[images/fys100.png]]
+
+```tex
+% preamble
+\usepackage{amsmath}
+\newcommand{\ihat}{\boldsymbol{\hat{\textbf{\i}}}}
+\newcommand{\jhat}{\boldsymbol{\hat{\textbf{\j}}}}
+\newcommand{\hhat}{\boldsymbol{\hat{\textbf{k}}}}
+
+% test
+
+$$ \vec{v} = x \ihat + y \jhat + z \hhat$$
+
+```
+
+
 ### Formelle versjoner av de latinske bokstavene
 
 [[images/formalmath.png]]
