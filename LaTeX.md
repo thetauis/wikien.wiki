@@ -13,11 +13,10 @@
 \newcommand{\hhat}{\boldsymbol{\hat{\textbf{k}}}}
 
 % test
-   \begin{align*}
-        \nvec{v} &= x \ihat + y \jhat + z \hhat \\
-        \vec{v} &= x \ihat + y \jhat + z \hhat
-    \end{align*}
-
+\begin{align*}
+   \nvec{v} &= x \ihat + y \jhat + z \hhat \\
+   \vec{v} &= x \ihat + y \jhat + z \hhat
+\end{align*}
 ```
 
 
