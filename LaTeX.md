@@ -1,5 +1,6 @@
 # Tips og triks
 
-`\usepackage{mathrsfs}
-
-\mathscr{V}`
+```tex
+\usepackage{mathrsfs}
+\mathscr{V}
+```
