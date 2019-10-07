@@ -7,7 +7,7 @@
 % etter begin{document}
 $$\mathscr{V}_0 = \mathscr{V} \sqrt{\frac{v^2}{c^2}}$$
 ```
-### Inkludere bibtex
+### Inkludere bibtex med natbibstil og linjebryte fornuftig
 
 I preamble
 ```tex
