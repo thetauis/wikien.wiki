@@ -34,8 +34,9 @@ $$ \vecsymb{\tau} = \vect{r} \times \vect{F}$$
 
 [[images/formalmath.png]]
 ```tex
+% i preamble
 \usepackage{mathrsfs}
-% etter begin{document}
+% i bruk
 $$\mathscr{V}_0 = \mathscr{V} \sqrt{\frac{v^2}{c^2}}$$
 ```
 ### Inkludere bibtex med natbibstil og linjebryte fornuftig
