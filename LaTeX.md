@@ -1,6 +1,6 @@
 # Tips og triks
 
-### FYS 100 i LaTeX
+## FYS 100 i LaTeX
 
 [[images/fys100.png]]
 
@@ -18,7 +18,17 @@
    \vec{v} &= x \ihat + y \jhat + z \hhat
 \end{align*}
 ```
+### Kryssprodukt av to vektorer
+[[images/fys100_2.png]]
 
+```tex
+% preamble
+\newcommand{\nvec}[1]{\boldsymbol{#1}}
+\newcommand{\vect}[1]{\vec {\mathbf #1}}
+\newcommand{\vecsymb}[1]{\vec {\nvec{#1}}}
+% i bruk
+$$ \vecsymb{\tau} = \vect{r} \times \vect{F}$$
+```
 
 ### Formelle versjoner av de latinske bokstavene
 
