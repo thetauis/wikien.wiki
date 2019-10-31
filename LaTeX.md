@@ -39,7 +39,7 @@ $$ \vecsymb{\tau} = \vect{r} \times \vect{F}$$
 % i bruk
 $$\mathscr{V}_0 = \mathscr{V} \sqrt{\frac{v^2}{c^2}}$$
 ```
-### Inkludere bibtex med natbibstil og linjebryte fornuftig
+### Inkludere bibtex med natbibstil og fornuftig linjebryting
 
 I preamble
 ```tex
