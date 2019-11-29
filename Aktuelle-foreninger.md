@@ -4,7 +4,7 @@
 
 [Norsk matematisk forening](https://web.matematikkforeningen.no/)
 
-[Delta](https://www.facebook.com/DeltaNTNU/)
+[Delta](https://www.facebook.com/DeltaNTNU/) evnt [hjemmeside](https://www.deltahouse.no/)
 
 # Fysikk
 Mest aktuell:
