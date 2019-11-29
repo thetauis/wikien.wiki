@@ -1,6 +1,10 @@
 # Statistikk
 [Norsk statistisk forening](https://sites.google.com/site/statistiskforening/)
 # Matematikk
+
+[Norsk matematisk forening](https://web.matematikkforeningen.no/)
+
+
 # Fysikk
 Mest aktuell:
 
@@ -8,7 +12,7 @@ Mest aktuell:
 
 
 
-[http://www.medfys.no/nyheter/](Norsk Forening for Medisinsk Fysikk)
+[Norsk Forening for Medisinsk Fysikk](http://www.medfys.no/nyheter/)
 
-[http://www.norskfysisk.no/](Norsk Fysisk Selskap (NFS))
+[Norsk Fysisk Selskap (NFS)](http://www.norskfysisk.no/)
 
