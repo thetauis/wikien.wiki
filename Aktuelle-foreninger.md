@@ -4,6 +4,7 @@
 
 [Norsk matematisk forening](https://web.matematikkforeningen.no/)
 
+[Delta](https://www.facebook.com/DeltaNTNU/)
 
 # Fysikk
 Mest aktuell:
@@ -16,3 +17,5 @@ Mest aktuell:
 
 [Norsk Fysisk Selskap (NFS)](http://www.norskfysisk.no/)
 
+#Matematikk og Fysikk
+[Nabla](https://nabla.no/)
