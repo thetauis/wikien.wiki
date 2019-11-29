@@ -5,8 +5,19 @@ Her følger en introduksjon til flere ting i R.
 R har innebygd funksjoner for å simulere fra mange ulike distribusjoner inkludert normalfordeling (*rnorm*) og uniform (*runif*). Hvis du ønsker å simulere fra en foredling som ikke har innebygd funksjon i R, er en god metode *Inverse Transform Sampling* (se STA510).
 
 ### Monte-Carlo integrasjon
+Hvis vi har et bestemt integral med en tilsynelatende komplisert integrand er det mulig å tilnærme integralet med Monte-Carlo metoder. Hvis vi ønsker å tilnærme \theta = \int_{a}^{b} f(x)dx, vil \hat{\theta} = (b-a)/m\sum_{i=1}^{m}f(X_i) konvergere i sannsynlighet til \theta. Så ved å sample *m* verdier fra en uniform fordeling kan vi tilnærme integralet.
 
-TBA
+```R
+#Tilnærming av et integral i R, e^x fra 2 til 4
+
+m <- 100000
+u <- runif(m, min = 2, max = 4)
+
+theta.hat <- (4-2)*mean(exp(-u))
+theta.hat
+```
+
+Dette vil alltid konvergere når m øker som følge av store talls lov, men den store utfordringen er at dette ofte tar veldig lang tid, spesielt hvis integralet er i flere dimensjoner. 
 
 ### Bootstrap
 Bootstrap er en metode for å simulere at vi har mer data en det vi virkelig har. I bootstrap metoder lager vi *B* nye datasett ved å sample fra det originale datasettet med tilbake legging. Vi kan da bruke de bootstrap samplene til å gjøre inferens på parametere i den opprinnelige fordelingen. Det er også mulig å bruke bootstrap til å finne ideelle tuning parametere, som et alternativ til cross-validation. Det vi da gjør er å se på gjennomsnittlig out-of-sample error over alle bootstrap samples, under f.eks. mean square loss, for hver mulige verdi av tuning parameteren, og velger den med lavest feil.
