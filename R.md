@@ -1,4 +1,5 @@
 # Intro til R
+Her følger en introduksjon til flere ting i R.
 
 ## Generering av tilfeldige tall og Monte-Carlo metoder
 R har innebygd funksjoner for å simulere fra mange ulike distribusjoner inkludert normalfordeling (*rnorm*) og uniform (*runif*). Hvis du ønsker å simulere fra en foredling som ikke har innebygd funksjon i R, er en god metode *Inverse Transform Sampling* (se STA510).
@@ -41,11 +42,41 @@ Med *family = "gaussian"* får vi vanlig lineær regresjon, og *family = "binomi
 [glm documentation](https://www.rdocumentation.org/packages/stats/versions/3.6.1/topics/glm) 
 
 ## Bedre plottebibliotek
-Standard funksjonen for plotting i R er underlegen *ggplot2*. 
+Standard funksjonen for plotting i R er underlegen *ggplot2*. For å bruke ggplot må dataene være lagret i dataframes.
 
 ```R
 library(ggplot2)
 
+#Veldig enkelt setup
+x <- seq(1,10, 0.1)
+Y <- rnorm(length(x)) + 2*sin(x) 
+
+df <- data.frame(x = x, y = Y, f = 2*sin(x))
+
+ggplot()+
+  geom_point(data = df, aes(x = x, y = y), color = "orange")+
+  geom_line(data = df, aes(x = x, y = f), color = "steelblue")
+
+```
+
+## Hypotesetesting
+Det er også mulig å bruke R til å gjøre hypotesetester. Hvis vi ønsker å gjøre en hypotesetest om en variable i en model er signifikant er trolig det letteste å bruke *summary* funksjonen på den aktuelle modellen og se på *z-score*. Det er også mulig å bruke R for å gjøre andre hypotesetester.
+
+### UMP tester (Karlin-Rubin theorem)
+Klarer vi å finne en sufficent statistic for en parameter kan vi bruke Karlin-Rubin teoremet for å finne UMP (uniformly most powerful) test.
+
+
+### Permutasjonstester
+Se pensum for STA510
+
+## Optimering og maksimum likelihood
+En mye brukt estimator er maksimum likelihood estimatoren. Klarer vi å finne (log) likelihood funksjonen kan vi bruke R til å finne ML estimatene. Disse har flere gode egenskaper (se teori for ML).
+
+```R
+#Funksjoner for å finne minima i R
+
+nlm(...)
+optim(...) #Denne er som oftest den beste
 ```
 
 ## Andre metoder
