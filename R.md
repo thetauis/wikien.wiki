@@ -91,7 +91,7 @@ Resultatet blir da følgende
 
 ![](https://github.com/pedernv/stuff/blob/master/example1.png)
 
-Ikke dårlig, men ggplot kan gjøre så mye mer. ggplot er veldig greit å bruke hvis vi ønsker å legge flere linjer i samme plot. Her er for å vise hva som er mulig å gjøre, ikke legg for mye vekt på hva de ulike linjene betyr.
+Ikke dårlig, men ggplot kan gjøre så mye mer. ggplot er veldig greit å bruke hvis vi ønsker å legge flere linjer i samme plot. Her følger et eksempel på hva som er mulig å gjøre. Tilsvarende ville trolig vært mye vanskeligere å få til med standard plottebiblioteket i R. Ikke legg for mye vekt på hva de ulike linjene betyr, dette er ment som demo (og litt fordi jeg er veldig fornøyd med resultatet). Fra koden ser vi at vært element begynner med en "geom_", som er standard for ggplot2. Et enkelt google søk vil vise mye av det andre som er mulig med ggplot2, hvis en er interessert i å se hva annet som er mulig
 ```R
 #Eksempel på hva som er mulig
 ggplot()+
