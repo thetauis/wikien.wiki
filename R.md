@@ -255,3 +255,6 @@ Nevrale nettverk er veldig i mote, men tar ofte lang tid å trene.
 library(nnet)
 library(neuralnet
 ```
+
+### Spline Interpolation
+En vanlig metode i regresjons problemstillinger er lineær regresjon, og GLM, som er nevnt over. Et alternativ er Generalized Additive Models, GAMs. Et spesialtilfelle her er splines, som effektivt er stykkevis kontinuerlig polynomer.
