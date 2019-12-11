@@ -71,13 +71,19 @@ Med *family = "gaussian"* får vi vanlig lineær regresjon, og *family = "binomi
 [glm documentation](https://www.rdocumentation.org/packages/stats/versions/3.6.1/topics/glm) 
 
 ## Bedre plottebibliotek
-Standard funksjonen for plotting i R er underlegen *ggplot2*. For å bruke ggplot må dataene være lagret i dataframes.
+Standard funksjonen for plotting i R er underlegen *ggplot2*. ggplot henter alle data fra dataframes. For å starte et plot skriver vi følgende kode i R.
+
+```R
+library(ggplot2)
+ggplot()+
+```
+Dette vi initialisere et "ggplot enviroment" som vi kan lage plottet over. Vi inkluderer "+" på slutten for å indikere at plottet vil inneholde flere elementer.
 
 Hvis vi kun ønsker å plotte linjer og punkter kan det gjøres på denne måten.
 ```R
 library(ggplot2)
 
-#Veldig enkelt setup
+#Veldig enkelt setup, så vi har et resultat og vise til
 x <- seq(1,10, 0.1)
 Y <- rnorm(length(x)) + 2*sin(x) 
 
@@ -90,6 +96,26 @@ ggplot()+
 Resultatet blir da følgende
 
 ![](https://github.com/pedernv/stuff/blob/master/example1.png)
+
+"geom_point()" lager alle punktene, og "geom_line()" lager linjen. Vi legger merke til at strukturen er den samme for begge. Vi starter med "data = df", som viser at dataene vi baserer plottet på er hentet fra data framen *df*. Videre har vi *aes()*. Denne funksjonen spesifiserer hva som skal plottes langs x-aksen og y-aksen, og vi gir den navn fra dataframen spesifisert, så løser *ggplot* resten.
+
+Det er også mulig å utvide og legge til navn på aksene og plottet
+```R
+library(ggplot2)
+
+#Veldig enkelt setup, så vi har et resultat og vise til
+x <- seq(1,10, 0.1)
+Y <- rnorm(length(x)) + 2*sin(x) 
+
+df <- data.frame(x = x, y = Y, f = 2*sin(x))
+
+ggplot()+
+  geom_point(data = df, aes(x = x, y = y), color = "orange")+
+  geom_line(data = df, aes(x = x, y = f), color = "steelblue")+
+  xlab("Navn på x-aksen")+
+  ylab("Navn på y-aksen")
+
+```
 
 Ikke dårlig, men ggplot kan gjøre så mye mer. ggplot er veldig greit å bruke hvis vi ønsker å legge flere linjer i samme plot. Her følger et eksempel på hva som er mulig å gjøre. Tilsvarende ville trolig vært mye vanskeligere å få til med standard plottebiblioteket i R. Ikke legg for mye vekt på hva de ulike linjene betyr, dette er ment som demo (og litt fordi jeg er veldig fornøyd med resultatet). Fra koden ser vi at vært element begynner med en "geom_", som er standard for ggplot2. Et enkelt google søk vil vise mye av det andre som er mulig med ggplot2, hvis en er interessert i å se hva annet som er mulig
 ```R
