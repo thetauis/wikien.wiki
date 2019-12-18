@@ -256,7 +256,7 @@ Ridge og lasso er betinget regresjon, på godt norsk. Vi tar utgangspunkt i vanl
 
 ```R
 library(glmnet)
-library(glmnetutils)
+library(glmnetUtils)
 ```
 ### Bagging
 I Bagging, eller bootstrap aggregating, tar vi å fitter trær på bootstrap samples og aggregerer resultatene fra alle trærne.
@@ -279,7 +279,7 @@ Nevrale nettverk er veldig i mote, men tar ofte lang tid å trene.
 
 ```R
 library(nnet)
-library(neuralnet
+library(neuralnet) 
 ```
 
 ### Spline Interpolation
