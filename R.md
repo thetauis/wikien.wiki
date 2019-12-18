@@ -1,6 +1,8 @@
 # Intro til R
 Her følger en introduksjon til flere ting i R. Her antas det kjennskap til hvordan R håndterer data i vektorer og data frames. De fleste funksjonene som blir brukt her er hentet fra ulike biblioteker
 
+[Søkemotor for ekstra CRAN pakker](https://rseek.org/)
+
 Disclaimer: Det er mulig at det er feil i det som står skrevet her.
 
 ## Generering av tilfeldige tall og Monte-Carlo metoder
@@ -284,3 +286,13 @@ library(neuralnet)
 
 ### Spline Interpolation
 En vanlig metode i regresjons problemstillinger er lineær regresjon, og GLM, som er nevnt over. Et alternativ er Generalized Additive Models, GAMs. Et spesialtilfelle her er splines, som effektivt er stykkevis kontinuerlig polynomer.
+
+## Statistikk og sannsynlighet 2 (STA500)
+### Markov chains
+```R
+install.packages("markovchain")
+install.packages("diagram")
+library(markovchain) 
+library(shape)
+library(diagram)
+```
