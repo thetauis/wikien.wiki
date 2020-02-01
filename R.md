@@ -184,6 +184,9 @@ gamma_mle #Vil inneholde ML estimatene
 ```
 Dette er en metode for å finne ML estimatene basert på dataene. Disse vil konvergere til de faktiske parameterne, gitt det faktisk er en underliggende gamma fordeling
 
+### EM-algoritmer
+TBA
+
 ## Andre metoder
 Andre metoder for klassifikasjon og regresjon, og hvordan implementere de i R.
 
